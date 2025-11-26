@@ -1,0 +1,38 @@
+# R specific files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Output files
+output/*.csv
+output/*.png
+output/plots/*.png
+output/wordclouds/*.png
+
+# Data files (keep structure, ignore actual data)
+data/*.txt
+data/*.csv
+!data/README.md
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# R packages (if local)
+packrat/
+renv/
